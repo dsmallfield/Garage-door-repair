@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northern Virginia Garage Door Repair draft</title>
+<meta name="claude:search" content="A draft website for a free garage door repair referral service in Northern Virginia. Homeowners pick their problem, such as a broken spring or an opener that won't work, and request a call back from one local garage door company; the form is a preview and sends nothing. Bold red design with an illustration of a garage door hanging crooked off its track. Similar to a home services lead generation or quote request site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#151213);--ink:light-dark(#1d1a1a,#f4efee);--soft:light-dark(#5a5250,#bdb3b1);--red:#b3261e;--sun:#ffd166;--band:light-dark(#fbeeec,#2a1b1a);--card:light-dark(#fff,#1f1a1a);--line:light-dark(#ecd9d6,#40302e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0 0 .4em;font-weight:700}
+h1{font-size:clamp(38px,6.5vw,58px)}h2{font-size:clamp(30px,4vw,40px)}h3{font-size:23px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.draft{background:#1d1a1a;color:#fff;font-size:14px;text-align:center;padding:8px 16px}
+.hero{background:var(--red);color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;flex-wrap:wrap}
+nav b{font-family:"Barlow Condensed";font-size:25px}
+nav span{font-size:15px;opacity:.9}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:28px;align-items:center;padding-bottom:48px}
+.hero p{font-size:19px;max-width:32em}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;background:var(--sun);color:#1d1a1a;text-decoration:none;border:0;font:600 17px Barlow,sans-serif;cursor:pointer}
+.band .btn,#request .btn{background:var(--red);color:#fff}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.honest{margin-top:18px;padding:14px 16px;border-radius:8px;background:rgba(0,0,0,.2);font-size:16px}
+svg{width:100%;height:auto;display:block}
+section{padding:56px 0}
+.lead{color:var(--soft);max-width:44em;font-size:18px}
+.probs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:22px}
+.probs div{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--red);border-radius:10px;padding:18px}
+.probs p{margin:0;color:var(--soft)}
+.warn{margin-top:22px;padding:16px 18px;border-radius:10px;background:var(--band);font-weight:600}
+.band{background:var(--band)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:22px}
+.steps div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.steps b{display:block;font:700 44px/1 "Barlow Condensed",sans-serif;color:var(--red)}
+.towns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;padding:0;list-style:none}
+.towns li{border:2px solid var(--line);border-radius:999px;padding:7px 14px}
+.towns li.first{border-color:var(--red);font-weight:600}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:22px}
+label{display:grid;gap:6px;font-weight:600;font-size:16px}
+input,select,textarea{font:16px Barlow,sans-serif;padding:12px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:48px}
+textarea{min-height:96px}
+.full{grid-column:1/-1}
+.consent{font-size:14px;color:var(--soft);font-weight:400}
+#note{font-weight:600;color:var(--red)}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{font-weight:600;cursor:pointer;min-height:32px}
+footer{background:#1d1a1a;color:#ddd;padding:32px 0;font-size:15px}
+@media(max-width:760px){.grid2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="draft">Draft preview. The form doesn't send anything yet, and nothing is live.</div>
+<div class="hero"><div class="wrap">
+<nav><b>Northern Virginia Garage Door Repair</b><span>A free referral service</span></nav>
+<div class="grid2">
+<div>
+<h1>Garage door stuck? Get a local repair company on the phone today.</h1>
+<p>Tell us what's wrong. One local garage door company serving Haymarket, Gainesville, Manassas and the rest of Northern Virginia calls you back with a quote.</p>
+<a class="btn" href="#request">Get a call back</a>
+<div class="honest">Up front: we're a free referral service, not a repair company, and we don't do the work. We pass your request to one independent local garage door company, and that company pays us a referral fee. You never pay us.</div>
+</div>
+<svg viewBox="0 0 520 360" role="img" aria-label="A house garage with its door hanging crooked off the track">
+<path d="M40 130 L260 30 L480 130 Z" fill="#7d1a14"/>
+<rect x="60" y="128" width="400" height="200" fill="#f6ece9"/>
+<rect x="100" y="160" width="320" height="168" fill="#2a2020"/>
+<g transform="rotate(-6 100 160)">
+<g fill="#fff" stroke="#c9b9b5" stroke-width="2">
+<rect x="102" y="162" width="316" height="34"/><rect x="102" y="196" width="316" height="34"/><rect x="102" y="230" width="316" height="34"/>
+</g>
+<g fill="#9cc3ff"><rect x="130" y="170" width="50" height="18" rx="2"/><rect x="205" y="170" width="50" height="18" rx="2"/><rect x="280" y="170" width="50" height="18" rx="2"/><rect x="355" y="170" width="50" height="18" rx="2"/></g>
+</g>
+<line x1="100" y1="160" x2="100" y2="328" stroke="#7a6a66" stroke-width="5"/>
+<line x1="420" y1="160" x2="420" y2="328" stroke="#7a6a66" stroke-width="5"/>
+<path d="M410 300 q14 -10 4 -22 q-12 -10 2 -22" stroke="#ffd166" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="412" cy="300" r="22" fill="none" stroke="#ffd166" stroke-width="3" stroke-dasharray="6 6"/>
+<rect x="0" y="328" width="520" height="32" fill="#1d1a1a" opacity=".25"/>
+<text x="260" y="352" font-family="Barlow,sans-serif" font-size="15" text-anchor="middle" fill="#fff">Off track, broken spring, dead opener</text>
+</svg>
+</div>
+</div></div>
+
+<section><div class="wrap">
+<h2>Problems local companies fix every day</h2>
+<p class="lead">Pick the closest match on the form below. The company asks you the rest when they call.</p>
+<div class="probs" id="probs"></div>
+<div class="warn">Please don't adjust or remove a broken spring yourself. Garage door springs hold a lot of tension and can cause serious injury. Keep the door closed, keep people clear of it, and let a trained tech handle it.</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>How it works</h2>
+<div class="steps">
+<div><b>1</b><h3>Tell us what's wrong</h3><p>Pick the problem, your town and the best number to reach you. It takes about a minute.</p></div>
+<div><b>2</b><h3>One company calls you</h3><p>We send your request to one local garage door company, not a dozen. They call or text you about a visit and a quote.</p></div>
+<div><b>3</b><h3>You decide</h3><p>You deal with the company directly and pay them for any work. There's no obligation to book.</p></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Where we refer</h2>
+<p class="lead">We start in western Prince William County and cover the rest of Northern Virginia.</p>
+<ul class="towns" id="towns"></ul>
+</div></section>
+
+<section id="request" class="band"><div class="wrap">
+<h2>Request a call back</h2>
+<p class="lead">This form is a preview. It doesn't send anything to anyone yet.</p>
+<form id="leadForm">
+<label>What's wrong?<select id="problem"></select></label>
+<label>Town<select id="town"></select></label>
+<label class="full">A few details<textarea id="details" placeholder="For example, loud bang last night and now the door won't open, two car garage"></textarea></label>
+<label>Your first name<input id="fname" autocomplete="given-name"></label>
+<label>Mobile number<input id="phone" type="tel" autocomplete="tel"></label>
+<label>How soon?<select id="when"><option>Today if possible</option><option>This week</option><option>Just getting quotes</option></select></label>
+<p class="full consent">By sending this, you agree that Northern Virginia Garage Door Repair, a referral service, can share your request with one local garage door company, which may call or text you about it, including by automated text. Message and data rates may apply. Reply STOP to stop texts. Agreeing isn't a condition of buying anything. Calls may be recorded.</p>
+<div class="full"><button class="btn" type="submit">Send my request</button> <span id="note" role="status"></span></div>
+</form>
+</div></section>
+
+<section><div class="wrap">
+<h2>Questions people ask</h2>
+<details open><summary>Are you a garage door company?</summary><p>No. We're a free referral service. The company we connect you with does the work and is responsible for it.</p></details>
+<details><summary>Do I pay you anything?</summary><p>No. The company that gets your request pays us a referral fee. You pay them for the job, at the price you agree with them.</p></details>
+<details><summary>Who are the companies?</summary><p>Independently owned local garage door businesses. We only refer companies that show us proof of insurance and a current Virginia license where the work needs one.</p></details>
+<details><summary>Will I get a lot of calls?</summary><p>No. Your request goes to one company only, and we never sell your details to anyone else.</p></details>
+<details><summary>What if nobody calls?</summary><p>Contact us and we'll follow up, or pass your request to another company if you'd like.</p></details>
+</div></section>
+
+<footer><div class="wrap">Northern Virginia Garage Door Repair is a free referral service, not a garage door repair company. Contact details, privacy policy and business address will be added before launch.</div></footer>
+
+<script>
+{
+const probs=[["Broken spring","Loud bang, then the door won't lift or feels very heavy."],["Door off track","Door hangs crooked, sticks or rubs."],["Opener not working","Remote, keypad or wall button does nothing."],["Snapped cable","A cable hangs loose and one side drops."],["Won't close all the way","Door reverses or stops partway down."],["New door or opener","Quotes for a replacement door or opener."]];
+const towns=["Haymarket","Gainesville","Manassas","Bristow","Centreville","Chantilly","Fairfax","Woodbridge","Leesburg","Ashburn","Reston","Herndon","Sterling","Springfield","Alexandria","Arlington"];
+const first=3;
+const $=i=>document.getElementById(i);
+$("probs").innerHTML=probs.map(([t,d])=>`<div><h3>${t}</h3><p>${d}</p></div>`).join("");
+$("problem").innerHTML=probs.map(([t])=>`<option>${t}</option>`).join("")+"<option>Something else</option>";
+$("towns").innerHTML=towns.map((t,i)=>`<li${i<first?' class="first"':''}>${t}</li>`).join("");
+$("town").innerHTML=towns.map(t=>`<option>${t}</option>`).join("")+"<option>Other Northern Virginia town</option>";
+$("leadForm").addEventListener("submit",e=>{e.preventDefault();$("note").textContent="Preview only: nothing was sent to anyone."});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
